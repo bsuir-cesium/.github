@@ -12,7 +12,7 @@
 | [sc-labs](https://github.com/bsuir-cesium/sc-labs) | Конструирование программного обеспечения | x86 ASM, C |
 | [computer-systems-and-networks](https://github.com/bsuir-cesium/computer-systems-and-networks) | Компьютерные системы и сети | Python, Go |
 | [wt-labs](https://github.com/bsuir-cesium/wt-labs) | Веб-технологии | Python |
-| [ti-labs](https://github.com/bsuir-cesium/ti-labs) | Теория информации | HTML, JS, CSS |
+| [information-theory](https://github.com/bsuir-cesium/information-theory) | Теория информации | HTML, JS, CSS |
 
 ### Курсовые работы
 
